@@ -1,0 +1,43 @@
+*{
+    box-sizing: border-box;
+    margin: 0 ;
+    background-color: rgb(255, 248, 240);
+}
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center; 
+    align-items: center;    
+    background-color: rgb(255, 248, 240);
+}
+
+h1{
+    color: rgb(133, 1, 1);
+}
+.card{
+    padding: 1rem;
+    color: rgb(133, 1, 1);
+    border: 2px solid darkred;
+    line-height: 3rem;
+    max-width: 600px;
+}
+.card input{
+    border: 2px solid rgb(133, 1, 1);
+    border-radius: 1rem;
+    padding: 0.4rem;
+    text-align: center;
+}
+.card button{
+    border: 2px solid rgb(133, 1, 1);
+    border-radius: 1rem;
+    padding: 0.4rem;
+    color: black;
+}
+
+.flash-success{
+    border: 1px solid darkred;
+    color: grey;
+    display: flex;
+    justify-content: space-evenly;
+    border-radius: 1rem;
+}
